@@ -23,4 +23,4 @@ RUN chmod +x /usr/local/bin/background.sh /usr/local/bin/watcher.sh /usr/local/b
 EXPOSE 80
 
 # Use tini as PID 1 for proper init behavior
-ENTRYPOINT ["/sbin/tini", "--", "/entrypoint.sh"]
+CMD ["/sbin/tini", "--", "/entrypoint.sh"]
